@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-	let message = 'Hello, World!';
+	const message = 'Hello, World!';
 	res.send(message);
 });
 
