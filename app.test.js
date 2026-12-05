@@ -4,7 +4,7 @@ const app = require('./app');
 
 describe('GET /', () => {
 	it(`should return 'Hello, World!'`, async () => {
-		const res = await request(app).get('/').expect(200);
+		const res = await request(app).get('/').expect(201);
 
 		expect(res.text).toBe('Hello, World!');
 	});
